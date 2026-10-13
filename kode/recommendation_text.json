@@ -1,0 +1,52 @@
+{
+  "segar": {
+    "status": "💡 Status: Buah/sayur terindikasi segar secara visual.",
+    "rekomendasi": [
+        "Kondisinya masih terlihat baik untuk dikonsumsi. Sebaiknya gunakan dalam waktu dekat agar kualitas rasa dan teksturnya tetap terjaga.",
+        "Simpan buah atau sayur sesuai jenisnya, karena tidak semua bahan memiliki kondisi penyimpanan yang sama. Pilih tempat yang paling sesuai agar kesegarannya bertahan lebih lama.",
+        "Cuci buah atau sayur dengan air mengalir sebelum dikonsumsi atau diolah. Langkah ini membantu membersihkan kotoran yang mungkin masih menempel di permukaan.",
+        "Jika bahan sudah dicuci tetapi belum akan digunakan, tiriskan hingga permukaannya tidak terlalu basah. Kelembapan berlebih dapat membuat sebagian buah dan sayur lebih cepat menurun kualitasnya.",
+        "Hindari menaruh buah atau sayur di tempat yang panas atau terkena sinar matahari langsung. Kondisi tersebut dapat mempercepat perubahan kualitas selama penyimpanan.",
+        "Hati-hati saat memindahkan atau menyimpan bahan. Tekanan dan benturan dapat menyebabkan memar yang membuatnya lebih cepat rusak.",
+        "Pisahkan bahan yang masih segar dari buah atau sayur yang sudah terlalu matang atau mulai rusak. Cara ini membantu menjaga bahan yang masih baik tetap dalam kondisi prima.",
+        "Gunakan bahan yang telah dibeli atau disimpan sebelumnya dan simpan bahan yang baru dibeli untuk diolah nanti. Kebiasaan ini membantu mengurangi bahan yang terlupakan sampai akhirnya terbuang.",
+        "Letakkan bahan yang harus segera digunakan di tempat yang mudah terlihat. Dengan begitu, Anda lebih mudah mengingat dan menggunakannya tepat waktu.",
+        "Potong buah atau sayur mendekati waktu makan atau pengolahan. Bagian yang sudah dipotong sebaiknya tidak dibiarkan lebih lama dari yang diperlukan.",
+        "Gunakan pisau, talenan, dan peralatan lain yang bersih saat mengolahnya. Kebersihan alat penting untuk mencegah kotoran berpindah ke bahan makanan.",
+        "Jauhkan buah dan sayur dari daging, ayam, atau ikan mentah selama penyimpanan dan persiapan. Pemisahan ini membantu mengurangi risiko kontaminasi silang.",
+        "Gunakan wadah penyimpanan yang bersih sebelum memasukkan buah atau sayur. Pastikan wadah tidak menyisakan kotoran atau cairan dari penyimpanan sebelumnya.",
+        "Jangan memenuhi ruang penyimpanan terlalu padat, terutama ketika menggunakan kulkas. Sedikit ruang di antara bahan membantu udara bersirkulasi dengan lebih baik.",
+        "Periksa kembali kondisinya sebelum dikonsumsi. Perubahan aroma, tekstur, warna, atau munculnya bagian yang lembek perlu diperhatikan meskipun hasil deteksi sebelumnya menunjukkan kondisi segar.",
+        "Jika muncul bagian yang memar atau rusak saat penyimpanan, segera pisahkan dari bagian yang masih baik. Gunakan bahan yang tersisa sesegera mungkin setelah diperiksa.",
+        "Bila jumlahnya terlalu banyak untuk segera dihabiskan, pertimbangkan mengolah sebagian menjadi makanan yang dapat dikonsumsi beberapa kali. Cara ini dapat memastikan bahan sudah dimanfaatkan sebelum kualitasnya menurun.",
+        "Atur jumlah bahan yang disimpan sesuai kebutuhan konsumsi. Membeli dan menyimpan dalam jumlah yang wajar dapat membantu mengurangi bahan yang terbuang.",
+        "Gunakan wadah atau tempat penyimpanan yang tidak membuat buah atau sayur terlalu lembap. Kondisi yang terlalu basah dapat mempercepat penurunan kualitas pada sebagian bahan.",
+        "Hasil deteksi menunjukkan kondisi yang tampak segar secara visual. Tetap gunakan penilaian langsung sebelum dikonsumsi, terutama bila terdapat perubahan pada aroma, tekstur, atau warna."
+    ]
+  },
+  "busuk": {
+    "status": "⚠️ Status: Buah/sayur terindikasi pembusukan/kerusakan secara visual.",
+    "rekomendasi": [
+        "Jangan konsumsi buah atau sayur yang terlihat busuk. Lebih aman untuk segera membuangnya daripada mencoba mempertahankan bahan yang sudah rusak.",
+        "Segera pisahkan bahan yang rusak dari buah dan sayur lainnya. Ini membantu mencegah bahan yang masih segar ikut terkena kerusakan.",
+        "Periksa bahan yang berada di dekatnya setelah menemukan satu bahan yang busuk. Perhatikan perubahan warna, tekstur, atau kondisi tidak normal pada bahan lain.",
+        "Jangan mencoba memperpanjang masa simpan bahan yang sudah terlihat busuk. Memindahkannya ke tempat lain tidak akan mengembalikan kondisi bahan menjadi segar.",
+        "Bungkus bahan yang rusak sebelum dibuang jika kondisinya basah atau berbau. Cara ini membantu menjaga area pembuangan tetap bersih.",
+        "Cuci tangan dengan sabun dan air mengalir setelah menangani bahan yang busuk. Lakukan sebelum menyentuh makanan atau peralatan lain.",
+        "Bersihkan pisau dan talenan yang digunakan untuk menangani bahan tersebut. Pastikan peralatan sudah bersih sebelum dipakai kembali.",
+        "Bersihkan rak, laci, atau wadah yang terkena cairan dari bahan yang rusak. Setelah dibersihkan, keringkan permukaannya sebelum digunakan lagi.",
+        "Periksa bagian dalam wadah setelah bahan busuk dikeluarkan. Sisa cairan atau potongan kecil yang tertinggal juga perlu dibersihkan.",
+        "Jangan mencampurkan bahan yang sudah busuk dengan bahan yang masih baik. Menyatukannya dalam satu wadah hanya akan membuat pemisahan menjadi lebih sulit.",
+        "Jangan memotong bagian yang rusak lalu langsung mengonsumsi sisanya jika bahan sudah menunjukkan pembusukan yang jelas. Kondisi bagian yang terlihat baik belum tentu menjamin seluruh bahan masih aman.",
+        "Jangan mencoba mengolah bahan yang sudah jelas busuk hanya untuk menghindari pemborosan. Ketika kualitasnya sudah menurun dan tampak rusak, membuangnya merupakan pilihan yang lebih aman.",
+        "Jika tersedia tempat sampah organik, buang bahan sesuai aturan pengelolaan sampah di lingkungan Anda. Gunakan fasilitas kompos hanya jika bahan dan sistem kompos setempat memang menerimanya.",
+        "Letakkan bahan yang akan dibuang dalam kantong atau wadah tersendiri. Jangan meletakkannya kembali di area yang digunakan untuk menyimpan makanan.",
+        "Setelah membuang bahan yang rusak, cek kembali stok yang disimpan bersamanya. Jika ada bahan lain yang mulai menunjukkan kerusakan, segera pisahkan juga.",
+        "Jangan memberikan buah atau sayur yang terindikasi busuk kepada orang lain untuk dikonsumsi. Bahan yang tidak layak untuk Anda sebaiknya tidak diberikan kepada orang lain.",
+        "Jika bahan rusak menyebabkan bau tidak sedap di tempat penyimpanan, bersihkan area tersebut setelah bahan dikeluarkan. Sirkulasi udara yang baik dapat membantu mengurangi bau yang tersisa.",
+        "Hindari menyentuh makanan lain sebelum mencuci tangan setelah menangani bahan busuk. Langkah sederhana ini membantu menjaga kebersihan selama menyiapkan makanan.",
+        "Catat atau perhatikan bahan yang paling cepat rusak setelah digunakan. Informasi ini dapat membantu Anda menyesuaikan jumlah pembelian dan cara penyimpanan berikutnya.",
+        "Hasil deteksi menunjukkan tanda kerusakan secara visual. Karena gambar tidak dapat memastikan seluruh kondisi bagian dalam, jangan konsumsi bahan tersebut bila pemeriksaan langsung juga menunjukkan tanda kerusakan."
+    ]
+  }
+}

@@ -9,10 +9,33 @@ Fitur Keamanan / Filtering:
 
 import os
 import cv2
+import json
+import random
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
 from PIL import Image, ImageTk
 from ultralytics import YOLO
+from pathlib import Path
+
+_PATH = Path(__file__).parent / "recommendation_text.json"
+
+# Dipakai hanya jika recommendation_text.json hilang / rusak
+_FALLBACK = {
+    "segar": {
+        "status": "💡 Status: Buah/sayur terindikasi segar secara visual.",
+        "rekomendasi": [
+            "Sangat layak dikonsumsi langsung atau disimpan di pendingin (kulkas) "
+            "untuk menjaga kualitas kesegarannya lebih lama."
+        ],
+    },
+    "busuk": {
+        "status": "⚠️ Status: Buah/sayur terindikasi pembusukan/kerusakan secara visual.",
+        "rekomendasi": [
+            "Sebaiknya dipisahkan dari bahan segar lainnya agar tidak menular, "
+            "atau segera diproses menjadi kompos (food waste) jika tidak layak dikonsumsi."
+        ],
+    },
+}
 
 class ModernFoodRescueApp:
     def __init__(self, root):
@@ -194,8 +217,39 @@ class ModernFoodRescueApp:
         )
         self.lbl_description.pack(fill="x")
 
-        # Load Model YOLO
+        # Load Model YOLO dan rekomendasi
+        self.load_recommendations()
         self.load_model()
+        
+    def load_recommendations(self):
+        """Muat teks rekomendasi dari JSON. Jika gagal, pakai teks fallback."""
+        self._last_choice = {}  # teks terakhir per kelas, agar tidak berulang beruntun
+        try:
+            with open(_PATH, encoding="utf-8") as f:
+                data = json.load(f)
+            for kunci in ("segar", "busuk"):
+                _ = data[kunci]["status"]
+                if not data[kunci]["rekomendasi"]:
+                    raise ValueError(f"Daftar rekomendasi '{kunci}' kosong")
+            self.recommendations = data
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            print(f"⚠️ Gagal memuat {_PATH}: {e}")
+            messagebox.showwarning(
+                "Peringatan Rekomendasi",
+                f"File rekomendasi tidak bisa dimuat:\n{_PATH}\n\n"
+                f"Detail: {e}\n\nAplikasi memakai teks rekomendasi bawaan."
+            )
+            self.recommendations = _FALLBACK
+
+    def ambil_deskripsi(self, kunci):
+        """Ambil status + satu rekomendasi acak untuk kelas 'segar' atau 'busuk'."""
+        kelas = self.recommendations[kunci]
+        pilihan = kelas["rekomendasi"]
+        if len(pilihan) > 1:
+            pilihan = [t for t in pilihan if t != self._last_choice.get(kunci)]
+        teks = random.choice(pilihan)
+        self._last_choice[kunci] = teks
+        return f"{kelas['status']}\nRekomendasi: {teks}"
 
     def load_model(self):
         self.model_path = os.path.join("kode", "runs", "freshness_yolo_cls", "weights", "best.pt")
@@ -277,22 +331,16 @@ class ModernFoodRescueApp:
                     bg="#DCFCE7", 
                     fg="#15803D" 
                 )
-                deskripsi_teks = (
-                    "💡 Status: Buah/sayur terindikasi segar secara visual.\n"
-                    "Rekomendasi: Sangat layak dikonsumsi langsung atau disimpan di pendingin (kulkas) "
-                    "untuk menjaga kualitas kesegarannya lebih lama."
-                )
+                deskripsi_teks = self.ambil_deskripsi("segar")
+                
             elif "ROTTEN" in name_upper or "BUSUK" in name_upper or "BAD" in name_upper:
                 self.lbl_category.config(
                     text=f"{class_name_original}", 
                     bg="#FEE2E2", 
                     fg="#B91C1C" 
                 )
-                deskripsi_teks = (
-                    "⚠️ Status: Buah/sayur terindikasi pembusukan/kerusakan secara visual.\n"
-                    "Rekomendasi: Sebaiknya dipisahkan dari bahan segar lainnya agar tidak menular, "
-                    "atau segera diproses menjadi kompos (food waste) jika tidak layak dikonsumsi."
-                )
+                deskripsi_teks = self.ambil_deskripsi("busuk")
+                
             else:
                 self.lbl_category.config(
                     text=f"{class_name_original}", 
