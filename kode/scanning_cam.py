@@ -320,7 +320,7 @@ class ModernFoodRescueApp:
             messagebox.showerror("Error", "Model YOLO belum berhasil dimuat!")
             return
 
-        self.cap = cv2.VideoCapture('')    # Ganti dengan URL IP Webcam Anda
+        self.cap = cv2.VideoCapture('')    # Ganti dengan URL IP Webcam 
         if not self.cap.isOpened():
             messagebox.showerror("Error", "Kamera tidak bisa diakses!")
             return
